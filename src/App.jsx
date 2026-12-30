@@ -10,6 +10,9 @@ function App() {
         <code className="rounded bg-slate-200 px-1.5 py-0.5">src/App.jsx</code>{' '}
         파일을 수정하면 화면에 바로 반영됩니다. 이은재가 만든 앱입니다.
       </p>
+      <p>
+        배화여자대학교 컴퓨터 공학과 1학년
+      </p>
       <button
         type="button"
         className="rounded-lg bg-blue-600 px-5 py-2.5 font-medium text-white hover:bg-blue-700"
